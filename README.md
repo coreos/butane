@@ -14,8 +14,8 @@ For more information, see [coreos/fedora-coreos-tracker#2006](https://github.com
 
 Butane (formerly the Fedora CoreOS Config Transpiler, FCCT) translates human readable Butane Configs
 into machine readable [Ignition](https://github.com/coreos/ignition) Configs. See the [getting
-started](https://github.com/coreos/ignition/tree/main/butane/docs/getting-started.md) guide for how to use Butane and the [configuration
-specifications](https://github.com/coreos/ignition/tree/main/butane/docs/specs.md) for everything Butane configs support.
+started](https://coreos.github.io/ignition/butane/getting-started/) guide for how to use Butane and the [configuration
+specifications](https://coreos.github.io/ignition/butane/specs/) for everything Butane configs support.
 
 For information on developing Butane, using it as a library, or understanding how the binaries released
-are built, see the [development docs](https://github.com/coreos/ignition/tree/main/butane/docs/development.md).
+are built, see the [development docs](https://coreos.github.io/ignition/development/).
