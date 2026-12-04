@@ -1,3 +1,21 @@
+// Site-wide notice for the archived Butane documentation site.
+// Rendered from _includes/archive_banner.html by _layouts/default.html, above
+// the breadcrumbs, so it appears at every viewport width (the theme's header
+// hook is hidden below 50rem).
+.archive-banner {
+  margin-bottom: $spacing-unit;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  background-color: $grey-lt-000;
+  border-left: 3px solid $link-color;
+  border-radius: $border-radius;
+}
+
+.archive-banner a {
+  font-weight: 600;
+}
+
 #spec-docs ~ ul {
   ul {
     border-left: 1px solid $grey-lt-300;

@@ -1,0 +1,12 @@
+<div id="archive-banner" class="archive-banner" role="note">
+  <strong>Archived documentation.</strong>
+  Butane now ships from the Ignition repository, and these pages are no longer updated.
+  {%- if page.url == "/development/" -%}
+    {%- assign current_url = "https://coreos.github.io/ignition/development/" -%}
+  {%- elsif page.url == "/release-notes/" -%}
+    {%- assign current_url = "https://coreos.github.io/ignition/release-notes/" -%}
+  {%- else -%}
+    {%- assign current_url = "https://coreos.github.io/ignition/butane" | append: page.url -%}
+  {%- endif %}
+  <a href="{{ current_url }}">Read this page on the current documentation site</a>.
+</div>
